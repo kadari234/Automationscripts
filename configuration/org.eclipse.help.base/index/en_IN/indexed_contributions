@@ -1,0 +1,21 @@
+#This is a generated file; do not edit.
+#Tue Apr 01 13:01:56 IST 2025
+org.eclipse.eclemma.doc=org.eclipse.eclemma.doc\n3.1.9.202405260028
+org.eclipse.egit.doc=org.eclipse.egit.doc\n7.1.0.202411261347-r
+org.eclipse.epp.mpc.help.ui=org.eclipse.epp.mpc.help.ui\n1.11.0.v20240709-0639
+org.eclipse.epp.mpc.ui=org.eclipse.epp.mpc.ui\n1.11.0.v20240709-0639
+org.eclipse.help=org.eclipse.help\n3.10.400.v20240415-0528
+org.eclipse.help.base=org.eclipse.help.base\n4.4.600.v20241120-1800
+org.eclipse.jdt=org.eclipse.jdt\n3.19.700.v20241120-1800
+org.eclipse.jdt.doc.user=org.eclipse.jdt.doc.user\n3.15.2400.v20241119-0550
+org.eclipse.m2e.core.ui=org.eclipse.m2e.core.ui\n2.1.0.20241011-0600
+org.eclipse.mylyn.github.doc=org.eclipse.mylyn.github.doc\n6.5.0.v20241002-1142
+org.eclipse.mylyn.help.ui=org.eclipse.mylyn.help.ui\n4.5.0.v20241002-1142
+org.eclipse.mylyn.wikitext.help.ui=org.eclipse.mylyn.wikitext.help.ui\n4.5.0.v20241002-1142
+org.eclipse.oomph.p2.doc=org.eclipse.oomph.p2.doc\n1.14.0.v20230625-0755
+org.eclipse.oomph.setup.doc=org.eclipse.oomph.setup.doc\n1.14.0.v20230618-0610
+org.eclipse.platform=org.eclipse.platform\n4.34.0.v20241120-1800
+org.eclipse.platform.doc.user=org.eclipse.platform.doc.user\n4.34.0.v20241119-0550
+org.eclipse.ui.cheatsheets=org.eclipse.ui.cheatsheets\n3.8.500.v20240621-0541
+org.eclipse.ui.intro=org.eclipse.ui.intro\n3.7.400.v20240414-0828
+org.eclipse.ui.intro.universal=org.eclipse.ui.intro.universal\n3.5.400.v20240414-1916
